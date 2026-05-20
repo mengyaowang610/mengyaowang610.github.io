@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft YaHei", sans-serif;
+}
+
+body {
+    /* 改为纯淡鹅黄绿纯色，去掉渐变 */
+    background-color: #f0f8e8;
+    min-height: 100vh;
+    color: #2c5234;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(255,255,255,0.85);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 24px rgba(44, 82, 52, 0.15);
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #1b4332;
+    margin-bottom: 30px;
+}
+
+.desc {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    color: #406c4b;
+}
+
+.btn-box {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.btn {
+    padding: 15px 40px;
+    border-radius: 50px;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: white;
+}
+
+.btn-animal {
+    background: #5a8f6b;
+}
+
+.btn-plant {
+    background: #74b98c;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(90, 143, 107, 0.3);
+}
+
+.question {
+    text-align: left;
+    margin: 25px 0;
+}
+
+.question h3 {
+    margin-bottom: 15px;
+    color: #2c5234;
+}
+
+.option {
+    display: block;
+    margin: 10px 0;
+    padding: 12px;
+    background: #f0f7f2;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option:hover {
+    background: #d8e9dc;
+}
+
+.result-card {
+    background: #f7fff9;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.link-authority {
+    color: #349868;
+    text-decoration: underline;
+    margin-top: 15px;
+    display: inline-block;
+}

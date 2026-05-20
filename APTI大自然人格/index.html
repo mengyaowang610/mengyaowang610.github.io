@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APTI 大自然人格测试</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        /* 仅首页生效的动态背景设置 */
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            /* 动态大自然背景图，每次刷新会随机换一张 */
+            background: url("https://picsum.photos/1920/1080?random=4") center/cover no-repeat fixed;
+            position: relative;
+        }
+
+        /* 背景遮罩：轻微压暗，不挡点击 */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.25);
+            pointer-events: none; /* 关键：遮罩不拦截点击 */
+            z-index: 0;
+        }
+
+        /* 主卡片 */
+        .card {
+            background: rgba(255, 255, 255, 0.92);
+            padding: 70px 90px;
+            border-radius: 24px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            animation: float 3s ease-in-out infinite alternate;
+        }
+
+        /* 卡片轻微浮动动画，让背景更有“动态感” */
+        @keyframes float {
+            from { transform: translateY(0); }
+            to { transform: translateY(-10px); }
+        }
+
+        /* 超大字体设置 */
+        .card h1 {
+            font-size: 44px;
+            color: #333;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .card p {
+            font-size: 22px;
+            line-height: 2;
+            color: #444;
+            margin-bottom: 40px;
+        }
+
+        /* 按钮容器 */
+        .button-group {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .button-group button {
+            font-size: 22px;
+            padding: 20px 50px;
+            border-radius: 40px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-animal {
+            background: #5a8f7b;
+            color: #fff;
+        }
+
+        .btn-plant {
+            background: #7fb09b;
+            color: #fff;
+        }
+
+        .button-group button:hover {
+            transform: scale(1.08);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+        }
+
+        /* 首页专属作者声明 */
+        .footer {
+            position: fixed;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 18px;
+            color: #fff;
+            z-index: 1;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>🌍 APTI 大自然人格</h1>
+        <p>每个人都拥有专属的自然灵魂<br>选择你的方向，开启人格探索之旅</p >
+        <div class="button-group">
+            <button class="btn-animal" onclick="location.href='test-animal.html'">🐾 动物人格测试</button>
+            <button class="btn-plant" onclick="location.href='test-plant.html'">🌿 植物人格测试</button>
+        </div>
+    </div>
+
+    <!-- 仅首页显示作者声明 -->
+    <div class="footer">
+        © 2026 APTI 大自然人格测试 | 作者声明：本测试仅供娱乐
+    </div>
+</body>
+</html>
